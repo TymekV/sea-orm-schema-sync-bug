@@ -1,0 +1,14 @@
+[package]
+name = "sea-orm-schema-sync-bug"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sea-orm = { version = "2.0.0-rc.18", features = ["sqlx-postgres", "runtime-tokio-rustls", "with-chrono", "with-json", "with-uuid", "schema-sync", "entity-registry"] }
+tokio = { version = "1.45.0", features = ["full"] }
+tracing = "0.1.41"
+tracing-error = "0.2.1"
+tracing-subscriber = { version = "0.3.19", features = [
+    "env-filter",
+    "time",
+] }
